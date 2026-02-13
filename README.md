@@ -1,1 +1,2 @@
-# git-practice
+# git-practice 1
+THIS IS GIT PRACTICE 1 FOR TRISAN
